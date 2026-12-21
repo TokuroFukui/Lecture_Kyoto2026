@@ -9,8 +9,11 @@
 }
 
 .page__hero--overlay .page__title {
-  text-wrap: balance;
   line-break: strict;
+}
+
+.page__hero--overlay .page__title span {
+  display: inline-block;
 }
 
 .page__content h1:not(:first-child) {
@@ -59,13 +62,22 @@
 }
 
 @media (max-width: 40em) {
+  .greedy-nav .site-title {
+    font-size: clamp(0.8rem, 4vw, 1rem);
+    margin-right: 0.5em;
+  }
+
   .page__hero--overlay .page__title {
     font-size: clamp(1.35rem, 6vw, 2rem);
     line-height: 1.4;
   }
 
   .page__content .schedule {
-    font-size: clamp(11px, 3.3vw, 16px);
+    font-size: clamp(12px, 3.75vw, 16px);
+  }
+
+  .schedule th span {
+    display: block;
   }
 
   .schedule th, .schedule td {
