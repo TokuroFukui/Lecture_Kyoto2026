@@ -5,7 +5,7 @@ sidebar:
   nav: "main"
 header:
   overlay_image: /assets/images/3018E8DC-FDC9-4674-974A-080CFC1D736C_1_105_c.jpeg
-  overlay_filter: 1.0
+  overlay_filter: 0.5
   show_overlay_excerpt: false
 ---
 
