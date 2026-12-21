@@ -4,7 +4,7 @@ layout: single
 sidebar:
   nav: "main"
 header:
-  overlay_image: /assets/images/TomonagaTsukuba.jpg
+  overlay_image: /assets/images/FC9DE5D1-7D8A-4449-92D2-A5C4226F4E20_1_105_c
   overlay_filter: 0.5
   show_overlay_excerpt: false
 ---
