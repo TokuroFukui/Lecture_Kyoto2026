@@ -1,1 +1,9 @@
 <link rel="stylesheet" href="{{ '/assets/css/custom.css' | relative_url }}?v={{ site.github.build_revision }}">
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: { '[+]': [['$', '$']] }
+    }
+  };
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
