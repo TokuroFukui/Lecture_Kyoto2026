@@ -2,7 +2,7 @@
 
 ## 物理学第二特別講義２「ハンズオンで学ぶ三体核力の基礎」
 
-- [講義ウェブサイト](https://tokurofukui.github.io/Lecture_Kyoto2026/)
+- [講義ウェブサイト](https://tokurofukui.github.io/Lecture_Kyoto2026/){:target="_blank"}
 - [質問・修正の連絡（GitHub Issues）](https://github.com/TokuroFukui/Lecture_Kyoto2026/issues)
 
 ## ウェブサイトの更新
