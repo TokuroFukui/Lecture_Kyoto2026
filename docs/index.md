@@ -4,7 +4,7 @@ layout: single
 sidebar:
   nav: "main"
 header:
-  overlay_image: /assets/images/FC9DE5D1-7D8A-4449-92D2-A5C4226F4E20_1_105_c.jpeg
+  overlay_image: /assets/images/3018E8DC-FDC9-4674-974A-080CFC1D736C_1_105_c.jpeg
   overlay_filter: 1.0
   show_overlay_excerpt: false
 ---
