@@ -1,0 +1,24 @@
+# docs/ からの相対パスを指定します。空欄の項目は「準備中」と表示します。
+# pdf: "assets/pdf/lecture1.pdf"
+# notebook: "assets/notebooks/1/example.ipynb"
+# ダウンロード用と Colab 用でファイルが異なる場合のみ colab を追加します。
+# colab: "assets/notebooks/1/example_colab.ipynb"
+
+basics:
+  pdf: ""
+  notebook: ""
+bound:
+  pdf: ""
+  notebook: ""
+scattering:
+  pdf: ""
+  notebook: ""
+three_body:
+  pdf: ""
+  notebook: ""
+topics:
+  pdf: ""
+colloquium:
+  pdf: ""
+report:
+  pdf: ""

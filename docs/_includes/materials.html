@@ -1,0 +1,28 @@
+{% assign files = site.data.materials[include.topic] %}
+{% assign label = include.label | default: "講義資料" %}
+<ul class="materials">
+  <li>
+    {% if files.pdf.size > 0 %}
+      <a href="{{ files.pdf | relative_url | escape }}" target="_blank" rel="noopener noreferrer">{{ label }}</a>
+    {% else %}
+      <a role="link" aria-disabled="true">{{ label }}（準備中）</a>
+    {% endif %}
+  </li>
+  {% if files.notebook != nil %}
+    <li>
+      {% if files.notebook.size > 0 %}
+        <a class="notebook" href="{{ files.notebook | relative_url | escape }}" download>Notebookをダウンロード</a>
+      {% else %}
+        <a class="notebook" role="link" aria-disabled="true">Notebookをダウンロード（準備中）</a>
+      {% endif %}
+    </li>
+    {% assign colab = files.colab | default: files.notebook %}
+    <li>
+      {% if colab contains ".ipynb" %}
+        <a class="colab" href="https://colab.research.google.com/github/{{ site.repository }}/blob/main/docs/{{ colab | escape }}" target="_blank" rel="noopener noreferrer">Google Colabで開く</a>
+      {% else %}
+        <a class="colab" role="link" aria-disabled="true">Google Colabで開く（準備中）</a>
+      {% endif %}
+    </li>
+  {% endif %}
+</ul>

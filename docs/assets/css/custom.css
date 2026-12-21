@@ -1,0 +1,79 @@
+.page__hero--overlay {
+  min-height: 300px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.page__hero--overlay .page__title {
+  text-wrap: balance;
+  line-break: strict;
+}
+
+.page__content h1:not(:first-child) {
+  margin-top: 3em;
+}
+
+.page__content .schedule {
+  display: table;
+  width: 100%;
+}
+
+.schedule th, .schedule td {
+  white-space: nowrap;
+  text-align: center;
+}
+
+.materials a[aria-disabled] {
+  cursor: not-allowed;
+  text-decoration: none;
+}
+
+.materials .notebook, .materials .colab {
+  display: inline-block;
+  padding: 10px 15px;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: background-color 0.3s;
+}
+
+.materials .notebook {
+  background-color: #1c64f2;
+  color: white;
+}
+
+.materials .colab {
+  background-color: #f9ab00;
+  color: #252a34;
+}
+
+.materials .notebook[href]:hover {
+  background-color: #0f4cbe;
+}
+
+.materials .colab[href]:hover {
+  background-color: #d89000;
+}
+
+@media (max-width: 40em) {
+  .page__hero--overlay .page__title {
+    font-size: clamp(1.35rem, 6vw, 2rem);
+    line-height: 1.4;
+  }
+
+  .page__content .schedule {
+    font-size: clamp(11px, 3.3vw, 16px);
+  }
+
+  .schedule th, .schedule td {
+    padding: 0.6em 0.1em;
+  }
+
+  .materials .notebook, .materials .colab {
+    font-size: 0.9em;
+    padding: 10px;
+  }
+}
