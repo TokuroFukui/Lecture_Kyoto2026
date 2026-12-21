@@ -129,3 +129,6 @@ header:
 {: #report}
 
 {% include materials.html topic="report" label="レポート課題" %}
+
+- 提出期限: 2027年xx月xx日
+- 提出方法: TBA
