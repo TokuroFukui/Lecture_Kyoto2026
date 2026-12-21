@@ -1,13 +1,16 @@
 {% assign files = site.data.materials[include.topic] %}
-{% assign label = include.label | default: "講義資料" %}
+{% if files.pdf != nil or files.notebook != nil %}
 <ul class="materials">
-  <li>
-    {% if files.pdf.size > 0 %}
-      <a href="{{ files.pdf | relative_url | escape }}" target="_blank" rel="noopener noreferrer">{{ label }}</a>
-    {% else %}
-      <a role="link" aria-disabled="true">{{ label }}（準備中）</a>
-    {% endif %}
-  </li>
+  {% if files.pdf != nil %}
+    {% assign label = include.label | default: "講義資料" %}
+    <li>
+      {% if files.pdf.size > 0 %}
+        <a href="{{ files.pdf | relative_url | escape }}" target="_blank" rel="noopener noreferrer">{{ label }}</a>
+      {% else %}
+        <a role="link" aria-disabled="true">{{ label }}（準備中）</a>
+      {% endif %}
+    </li>
+  {% endif %}
   {% if files.notebook != nil %}
     <li>
       {% if files.notebook.size > 0 %}
@@ -26,3 +29,4 @@
     </li>
   {% endif %}
 </ul>
+{% endif %}

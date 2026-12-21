@@ -1,23 +1,28 @@
-# docs/ からの相対パスを指定します。空欄の項目は「準備中」と表示します。
-# pdf: "assets/pdf/lecture1.pdf"
-# notebook: "assets/notebooks/1/example.ipynb"
-# ダウンロード用と Colab 用でファイルが異なる場合のみ colab を追加します。
-# colab: "assets/notebooks/1/example_colab.ipynb"
+# docs/ からの相対パスを指定します。"" は「準備中」と表示します。
+# 第1講〜第8講で共用する PDF はここに一度だけ指定します。
+lectures:
+  pdf: "https://drive.google.com/file/d/1jc_HPNUnT6RuQo-0o5_qhsa1uDlbVJDs/view?usp=sharing"  # 例 "assets/pdf/Kyoto2026.pdf"
 
-basics:
-  pdf: ""
+# 各講のサンプルコード。配布する講に notebook を指定します。
+# notebook: "assets/notebooks/1/example.ipynb"
+# Colab 用のファイルが異なる場合のみ colab を追加します。
+# colab: "assets/notebooks/1/example_colab.ipynb"
+lecture1:
   notebook: ""
-bound:
-  pdf: ""
+lecture2:
   notebook: ""
-scattering:
-  pdf: ""
+lecture3:
   notebook: ""
-three_body:
-  pdf: ""
+lecture4:
   notebook: ""
-topics:
-  pdf: ""
+lecture5:
+  notebook: ""
+lecture6:
+  notebook: ""
+lecture7: {}
+lecture8: {}
+
+# 談話会とレポートは講義資料とは別の PDF です。
 colloquium:
   pdf: ""
 report:

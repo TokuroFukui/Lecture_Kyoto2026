@@ -4,18 +4,22 @@ layout: single
 sidebar:
   nav: "main"
 header:
-  overlay_image: /assets/images/3018E8DC-FDC9-4674-974A-080CFC1D736C_1_105_c.jpeg
+  overlay_image: /assets/images/sagipark.jpeg
   overlay_filter: 0.5
   show_overlay_excerpt: false
 ---
 
 # 概要
 
-陽子と中性子を結びつける核力は、原子核の構造をどのように決めるのだろうか。本講義では、まず二つの核子の間に働く力を調べ、次に三つの核子が同時に関わる三体核力の役割を考える。Pythonで数値計算を行い、核力の性質をハンズオン形式で学ぶ。Pythonの予備知識は必要ない。
+核力はフェムトスケールの量子系である原子核の存在形態やダイナ
+ミクスを微視的に理解する鍵である。本講義では、二体核力にとどま
+らず、三体核力の基礎を数値計算を通じてハンズオン形式で学ぶ。数
+値計算には Python を使用するが、Python の予備知識は必要ない。
+また、カイラル有効場理論から導出された核力と原子核構造につい
+ても紹介する(こちらはハンズオンではない)。
 
-最後に、カイラル有効場理論に基づく核力と原子核構造の研究を紹介する。
 
-[スケジュール](#schedule)と[講義内容（予定）](#lectures)を以下に示す。講義資料とサンプルコードは、各項目に順次掲載する。
+[スケジュール](#schedule)と[講義内容（予定）](#lectures)を以下に示す。第1講から第8講までは共通の講義資料（PDF）を使う。サンプルコードは各講の欄に順次掲載する。
 
 講義に関する質問や、資料・サンプルコードの誤りの連絡は、以下で受け付ける。
 
@@ -29,56 +33,93 @@ header:
 
 | 時間 | 12月23日<span>（水）</span> | 12月24日<span>（木）</span> | 12月25日<span>（金）</span> |
 | --- | --- | --- | --- |
-| 10:30〜12:00 | [第1講](#first-room) | 第4講 | 第7講 |
-| 13:15〜14:45 | 第2講 | 第5講 | 第8講 |
-| 15:00〜16:30 | 第3講 | 第6講 | [談話会](#colloquium) |
+| 10:30〜12:00 | [第1講 <br> 核力の概観・Yukawa ポテンシャル](#lecture1) | [第4講 <br> パイオンレス有効場理論と二核子散乱](#lecture4) | [第7講 <br> カイラル有効場理論](#lecture7) |
+| 13:15〜14:45 | [第2講 <br> テンソル力と重陽子](#lecture2) | [第5講 <br> パイオンレス有効場理論と三体束縛系](#lecture5) | [第8講 <br> カイラル有効場理論と最近の話題](#lecture8) |
+| 15:00〜16:30 | [第3講 <br> 中間子論](#lecture3) | [第6講 <br> Fujita&ndash;Miyazawa 三体核力](#lecture6) | [物理学第二教室談話会](#seminar) |
 {: .schedule }
 
 **第1講のみ北館第一講義室（北265）** で行う。第2講以降と談話会の会場は、理学研究科5号館5階・第4講義室。
 {: #first-room }
 
-日程・教室の最新情報は[京都大学の案内](https://www.scphys.kyoto-u.ac.jp/education/announce2026.html)を参照してほしい。
+日程・教室の最新情報は[京都大学の案内](https://www.scphys.kyoto-u.ac.jp/education/announce2026.html){:target="_blank"}を参照してほしい。
 
-# 講義内容（予定）
+# 講義内容
 {: #lectures }
 
-以下はシラバスに沿った予定であり、扱う内容や順序は一部変更する場合がある。
+## 講義資料
+{% include materials.html topic="lectures" label="講義資料 PDF" %}
+- 諸事情によりダウンロードできない設定
 
-## 核物理の基本事項
+<!-- 以下はシラバスに沿った予定であり、扱う内容や順序は一部変更する場合がある。 -->
 
-核力はどのくらいの距離まで届き、どれほど強いのか。簡単な模型を使い、Pythonで計算しながら調べる。
+## 第1講: 核力の概観・Yukawa ポテンシャル
+{: #lecture1}
 
-{% include materials.html topic="basics" %}
+核力の概観を学んだのち、Yukawa ポテンシャルで重陽子を記述する。
 
-## 二体束縛問題
+{% include materials.html topic="lecture1" %}
 
-陽子と中性子が束縛した重陽子を例に、Rayleigh–Ritzの変分法を学ぶ。テンソル力が重陽子の波動関数に与える影響を調べる。
+## 第2講: テンソル力と重陽子
+{: #lecture2}
 
-{% include materials.html topic="bound" %}
+ 核力の最も重要な非中心力であるテンソル力について説明する。
+ また、重陽子に関する様々な観測量を計算し、実験値と比較する。
 
-## 二体散乱問題
 
-中間子の交換によって核力がどのように生じるかを考える。二つの核子の散乱を取り上げ、スピン軌道力の働きを調べる。
+{% include materials.html topic="lecture2" %}
 
-{% include materials.html topic="scattering" %}
+## 第3講: 中間子論
+{: #lecture3}
 
-## 三体束縛問題
+ 核力を1つの中間子の交換で表現したポテンシャル（one-boson exchange potential; OBEP）について学ぶ。
+ 重陽子を OBEP に基づいて記述する。
 
-三つの核子からなる原子核の束縛状態を計算する。藤田・宮沢型の三体核力を加えると、束縛エネルギーがどう変わるかを調べる。
+{% include materials.html topic="lecture3" %}
 
-{% include materials.html topic="three_body" %}
+## 第4講: パイオンレス有効場理論と二核子散乱
+{: #lecture4}
 
-## 最近の話題
+
+
+{% include materials.html topic="lecture4" %}
+
+## 第5講: パイオンレス有効場理論と三体束縛系
+{: #lecture5}
 
 カイラル有効場理論から三体核力がどのように導かれるかを紹介し、原子核の構造に及ぼす影響を考える。
 
-{% include materials.html topic="topics" %}
+{% include materials.html topic="lecture5" %}
+
+## 第6講: Fujita&ndash;Miyazawa 三体核力
+{: #lecture6}
+
+三つの核子からなる原子核の束縛状態を計算する。藤田・宮沢型の三体核力を加えると、束縛エネルギーがどう変わるかを調べる。
+
+{% include materials.html topic="lecture6" %}
+
+## 第7講: カイラル有効場理論
+{: #lecture7}
+
+カイラル有効場理論の概要と三体核力について紹介する。
+
+{% include materials.html topic="lecture7" %}
+
+## 第8講: カイラル有効場理論と最近の話題
+{: #lecture8}
+
+カイラル有効場理論が導く核力が核子多体系に及ぼす影響を考える。
+
+{% include materials.html topic="lecture8" %}
 
 ## 物理学第二教室談話会
-{: #colloquium }
+{: #seminar }
+
+- **タイトル**: 三体核力の "解剖" と核構造
+- **概要**: 多体核力を整合的に導くカイラル有効場理論の発展により、三体核力の理解は着実に深まっている。三体核力は原子核のエネルギーや半径、核物質の飽和性といった基本的性質の理解に不可欠だが、その寄与の詳細なメカニズムには未解明な点が多い。そこで我々は、既約テンソル分解を用いて三体核力を "解剖" するアプローチを導入した。本講演ではまず、軽い原子核の殻構造の起源に迫り、特に1階の三体核力がスピン軌道分離を促進することを強調する。続いてCa同位体を取り上げ、魔法数28の形成には0階と1階の成分の競合が重要であることを報告する。最後に、1階の三体核力とDzyaloshinsky&ndash;Moriya相互作用の類似性に着目し、三体核力が誘起する新奇な現象について議論する。
 
 {% include materials.html topic="colloquium" label="談話会資料" %}
 
-## レポート問題
+## レポート課題
+{: #report}
 
-{% include materials.html topic="report" label="レポート問題" %}
+{% include materials.html topic="report" label="レポート課題" %}

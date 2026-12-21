@@ -1,4 +1,4 @@
-title: "京都大学 集中講義2026 by 福井徳朗"
+title: "京都大学 集中講義 2026 by 福井徳朗"
 description: "物理学第二特別講義２「ハンズオンで学ぶ三体核力の基礎」の講義資料とサンプルコード"
 locale: "ja-JP"
 url: "https://tokurofukui.github.io"
@@ -6,7 +6,7 @@ baseurl: "/Lecture_Kyoto2026"
 repository: "TokuroFukui/Lecture_Kyoto2026"
 
 remote_theme: "mmistakes/minimal-mistakes"
-minimal_mistakes_skin: "dark"
+minimal_mistakes_skin: "neon"
 plugins:
   - jekyll-remote-theme
   - jekyll-include-cache
