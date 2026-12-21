@@ -19,7 +19,9 @@ header:
 ても紹介する(こちらはハンズオンではない)。
 
 
-[スケジュール](#schedule)と[講義内容（予定）](#lectures)を以下に示す。第1講から第8講までは共通の講義資料（PDF）を使う。サンプルコードは各講の欄に順次掲載する。
+[スケジュール](#schedule)と[講義内容（予定）](#lectures)を以下に示す。
+第1講から第6講までは共通の講義資料（PDF）を使う。
+サンプルコードは各講の欄に順次掲載する。
 
 講義に関する質問や、資料・サンプルコードの誤りの連絡は、以下で受け付ける。
 
@@ -47,7 +49,8 @@ header:
 {: #lectures }
 
 ## 講義資料
-{% include materials.html topic="lectures" label="講義資料 PDF" %}
+<!-- {% include materials.html topic="lectures" label="講義資料 PDF" %} -->
+- To be available soon
 - 章により日本語と英語が混在してしまっている
 - 諸事情によりダウンロードできないよう設定している
 
@@ -80,8 +83,6 @@ header:
 ## 第4講: パイオンレス有効場理論と二核子散乱
 {: #lecture4}
 
-
-
 {% include materials.html topic="lecture4" %}
 
 ## 第5講: パイオンレス有効場理論と三体束縛系
@@ -103,14 +104,18 @@ header:
 
 カイラル有効場理論の概要と三体核力について紹介する。
 
-{% include materials.html topic="lecture7" %}
+- [第7講資料](hoge){:target="_blank"}
+
+<!-- {% include materials.html topic="lecture7" %} -->
 
 ## 第8講: カイラル有効場理論と最近の話題
 {: #lecture8}
 
 カイラル有効場理論が導く核力が核子多体系に及ぼす影響を考える。
 
-{% include materials.html topic="lecture8" %}
+- [第8講資料](fuga){:target="_blank"}
+
+<!-- {% include materials.html topic="lecture8" %} -->
 
 ## 物理学第二教室談話会
 {: #seminar }
