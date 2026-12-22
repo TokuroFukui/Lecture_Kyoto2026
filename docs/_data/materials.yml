@@ -1,18 +1,20 @@
-# docs/ からの相対パスを指定します。"" は「準備中」と表示します。
+# pdf と notebook は docs/ からの相対パスまたは URL を指定します。"" は「準備中」と表示します。
 # 第1講〜第8講で共用する PDF はここに一度だけ指定します。
 lectures:
   pdf: "https://drive.google.com/file/d/1jc_HPNUnT6RuQo-0o5_qhsa1uDlbVJDs/view?usp=sharing"  # 例 "assets/pdf/Kyoto2026.pdf"
 
 # 各講のサンプルコード。配布する講に notebook を指定します。
-# notebook: "assets/notebooks/1/example.ipynb"
-# Colab 用のファイルが異なる場合のみ colab を追加します。
-# colab: "assets/notebooks/1/example_colab.ipynb"
+# 配布ファイルは python3 scripts/build_downloads.py で生成します。
+# colab はリポジトリのルートからの相対パスです。
 lecture1:
-  notebook: ""
+  notebook: "assets/downloads/gem_yukawa_public.ipynb"
+  colab: "src/notebooks/1/gem_yukawa_public.ipynb"
 lecture2:
-  notebook: ""
+  notebook: "assets/downloads/gem_tensor_public.ipynb"
+  colab: "src/notebooks/2/gem_tensor_public.ipynb"
 lecture3:
-  notebook: ""
+  notebook: "assets/downloads/gem_obep_public.zip"
+  colab: "src/notebooks/3/gem_obep_public.ipynb"
 lecture4:
   notebook: ""
 lecture5:

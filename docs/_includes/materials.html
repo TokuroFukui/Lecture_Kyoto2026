@@ -14,15 +14,21 @@
   {% if files.notebook != nil %}
     <li>
       {% if files.notebook.size > 0 %}
-        <a class="notebook" href="{{ files.notebook | relative_url | escape }}" download>Notebookをダウンロード</a>
+        {% if files.notebook contains ".zip" %}
+          {% assign download_label = "サンプルコード一式をダウンロード（ZIP）" %}
+        {% else %}
+          {% assign download_label = "Notebookをダウンロード" %}
+        {% endif %}
+        <a class="notebook" href="{{ files.notebook | relative_url | escape }}" download>{{ download_label }}</a>
       {% else %}
         <a class="notebook" role="link" aria-disabled="true">Notebookをダウンロード（準備中）</a>
       {% endif %}
     </li>
-    {% assign colab = files.colab | default: files.notebook %}
+    {% assign colab = files.notebook | prepend: "docs/" %}
+    {% assign colab = files.colab | default: colab %}
     <li>
       {% if colab contains ".ipynb" %}
-        <a class="colab" href="https://colab.research.google.com/github/{{ site.repository }}/blob/main/docs/{{ colab | escape }}" target="_blank" rel="noopener noreferrer">Google Colabで開く</a>
+        <a class="colab" href="https://colab.research.google.com/github/{{ site.repository }}/blob/main/{{ colab | escape }}" target="_blank" rel="noopener noreferrer">Google Colabで開く</a>
       {% else %}
         <a class="colab" role="link" aria-disabled="true">Google Colabで開く（準備中）</a>
       {% endif %}
