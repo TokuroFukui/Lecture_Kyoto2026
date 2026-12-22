@@ -49,12 +49,12 @@ header:
 {: #lectures }
 
 ## 講義資料
-<!-- {% include materials.html topic="lectures" label="講義資料 PDF" %} -->
-- To be available soon
+
+{% include materials.html topic="lectures" label="講義資料 PDF" %}
+
 - 未完成であり、随時更新する
   - 最終更新: 2026年12月23日
   - 章により日本語と英語が混在してしまっている
-<!-- - 諸事情によりダウンロードできないよう設定している -->
 
 <!-- 以下はシラバスに沿った予定であり、扱う内容や順序は一部変更する場合がある。 -->
 
@@ -135,7 +135,7 @@ Fujita&ndash;Miyazawa 三体核力の三体束縛系への寄与を調べる。
 ## レポート課題
 {: #report}
 
-{% include materials.html topic="report" label="レポート課題" %}
+{% include materials.html topic="report" label="レポート課題 PDF" %}
 
 - 提出期限: 2027年xx月xx日
 - 提出方法: TBA

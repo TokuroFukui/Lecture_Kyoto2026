@@ -1,7 +1,7 @@
 # pdf と notebook は docs/ からの相対パスまたは URL を指定します。"" は「準備中」と表示します。
-# 第1講〜第8講で共用する PDF はここに一度だけ指定します。
+# 第1講〜第6講で共用する PDF はここに一度だけ指定します。
 lectures:
-  pdf: "https://drive.google.com/file/d/1jc_HPNUnT6RuQo-0o5_qhsa1uDlbVJDs/view?usp=sharing"  # 例 "assets/pdf/Kyoto2026.pdf"
+  pdf: "assets/pdf/KyotoHandson3NF2026_v1.pdf"
 
 # 各講のサンプルコード。配布する講に notebook を指定します。
 # 配布ファイルは python3 scripts/build_downloads.py で生成します。
@@ -28,4 +28,4 @@ lecture8: {}
 colloquium:
   pdf: ""
 report:
-  pdf: ""
+  pdf: "assets/pdf/KyotoHandson3NF2026_report_v1.pdf"
