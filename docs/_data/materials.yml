@@ -16,7 +16,8 @@ lecture3:
   notebook: "assets/downloads/gem_obep_public.zip"
   colab: "src/notebooks/3/gem_obep_public.ipynb"
 lecture4:
-  notebook: ""
+  notebook: "assets/downloads/ls_pionless_public.zip"
+  colab: "src/notebooks/4/ls_pionless_public.ipynb"
 lecture5:
   notebook: ""
 lecture6:

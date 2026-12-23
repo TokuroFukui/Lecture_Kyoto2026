@@ -12,6 +12,9 @@
 - [第1講 Yukawa ポテンシャル](src/notebooks/1/gem_yukawa_public.ipynb)
 - [第2講 テンソル力と重陽子](src/notebooks/2/gem_tensor_public.ipynb)
 - [第3講 中間子論（OBEP）](src/notebooks/3/)
+- [第4講 パイオンレス有効場理論と二核子散乱](src/notebooks/4/)
+
+第4講は [Google Colab で開く](https://colab.research.google.com/github/TokuroFukui/Lecture_Kyoto2026/blob/main/src/notebooks/4/ls_pionless_public.ipynb) と、最初のコードセルでモジュールと PWA93 のデータを取得できる。手元の Jupyter では、[演習用 ZIP](https://tokurofukui.github.io/Lecture_Kyoto2026/assets/downloads/ls_pionless_public.zip) を展開して `ls_pionless_public.ipynb` を開く。
 
 <!-- 第3講では `obep.py` を編集します。Colab では最初のコードセルを実行すると、必要な5つのモジュールがそろいます。手元の Jupyter では、ZIP を展開してから中のノートブックを開いてください。 -->
 

@@ -10,25 +10,33 @@ SOURCE = ROOT / "src" / "notebooks"
 DOWNLOADS = ROOT / "docs" / "assets" / "downloads"
 
 
+def build_zip(lecture, notebook, files):
+    """Keep paths relative to the notebook, with reproducible timestamps."""
+    folder = SOURCE / lecture
+    with ZipFile(DOWNLOADS / f"{notebook}.zip", "w") as archive:
+        for name in (f"{notebook}.ipynb", *files):
+            data = (folder / name).read_bytes()
+            archive.writestr(ZipInfo(name), data, compress_type=ZIP_DEFLATED)
+
+
 def main():
     DOWNLOADS.mkdir(parents=True, exist_ok=True)
     for path in (SOURCE / "1/gem_yukawa_public.ipynb", SOURCE / "2/gem_tensor_public.ipynb"):
         copyfile(path, DOWNLOADS / path.name)
 
     # Include only the files needed for the third exercise.
-    files = (
-        "gem_obep_public.ipynb",
+    build_zip("3", "gem_obep_public", (
         "g3rs.py",
         "gem_nt.py",
         "gem_tools.py",
         "obep.py",
         "physconst.py",
-    )
-    with ZipFile(DOWNLOADS / "gem_obep_public.zip", "w") as archive:
-        for name in files:
-            # Use a fixed timestamp so unchanged files give the same archive.
-            data = (SOURCE / "3" / name).read_bytes()
-            archive.writestr(ZipInfo(name), data, compress_type=ZIP_DEFLATED)
+    ))
+
+    # Colab and local Jupyter use the same modules and np phase shifts.
+    folder = SOURCE / "4"
+    files = sorted(folder.glob("src/*.py")) + sorted(folder.glob("PWA93/*_np.txt"))
+    build_zip("4", "ls_pionless_public", [p.relative_to(folder).as_posix() for p in files])
 
 
 if __name__ == "__main__":
