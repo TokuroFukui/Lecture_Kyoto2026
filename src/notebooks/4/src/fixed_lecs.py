@@ -113,8 +113,8 @@ def compare_p_waves(cases, fixed_scan, output_path, *, by_case=False, pwa93_dire
 
     triplet = ("3P0", "3P1", "3P2")
     channels = triplet if by_case else (*triplet, "1P1")
-    if not cases or (by_case and len(cases) not in (2, 4)):
-        raise ValueError("Supply at least one LS strength, or two or four interactions for by_case=True.")
+    if not cases:
+        raise ValueError("Supply at least one interaction.")
 
     # Use the same momentum grid for all interactions.
     grid = fixed_scan.momenta_fm_inverse
@@ -129,9 +129,15 @@ def compare_p_waves(cases, fixed_scan, output_path, *, by_case=False, pwa93_dire
     momenta = grid * hc
     reference = [_pwa93_points(pwa93_directory, j, momenta[-1]) for j in columns]
     styles = ("-", "--", "-.", ":")
-    rows = len(cases) // 2 if by_case else 2
-    fig, axes = plt.subplots(rows, 2, figsize=(10, 4 if rows == 1 else 6.5),
+    # Exercise 2 adds one panel per interaction. Exercise 1 keeps one per channel.
+    panels = len(cases) if by_case else len(channels)
+    ncols = min(2, panels)
+    nrows = (panels + 1) // 2
+    figsize = (5.5 if panels == 1 else 10, 4 + 2.5 * (nrows - 1))
+    fig, axes = plt.subplots(nrows, ncols, figsize=figsize,
                              sharex=True, sharey=by_case, squeeze=False, layout="constrained")
+    if panels < axes.size:
+        axes[-1, -1].remove()
     if by_case:
         # Show the three triplet phases on the same scale for each interaction.
         for axis, (case, angles) in zip(axes.flat, phases.items()):
@@ -149,10 +155,12 @@ def compare_p_waves(cases, fixed_scan, output_path, *, by_case=False, pwa93_dire
                 axis.plot(momenta, angles[:, j], styles[i % len(styles)], lw=2,
                           label=rf"$\lambda_{{\rm LS}}={strength:g}$")
             axis.plot(*reference[j], "o", ms=3.5, mfc="none", mec="black", mew=0.8, label="PWA93 np")
-    for axis in axes.flat:
+    for axis in fig.axes:
         axis.grid(alpha=0.22)
         axis.set_xlim(0, momenta[-1])
-    for axis in axes[-1]:
+    # Label the lowest occupied panel in each column, even with three panels.
+    for axis in fig.axes[-ncols:]:
+        axis.tick_params(labelbottom=True)
         axis.set_xlabel(r"$p_{\rm rel}$ [MeV/$c$]")
     fig.supylabel("Phase shift [deg]")
     handles, labels = axes.flat[0].get_legend_handles_labels()
