@@ -7,13 +7,13 @@
 
 ## 演習用ノートブック
 
-[講義ウェブサイトの各講の欄](https://tokurofukui.github.io/Lecture_Kyoto2026/#lecture1)から、サンプルコードをダウンロードするか、Google Colab で開けます。
+[講義ウェブサイトの各講の欄](https://tokurofukui.github.io/Lecture_Kyoto2026/#lecture1)から、サンプルコードをダウンロードするか、Google Colab で開くことができる。
 
-- [第1講　Yukawa ポテンシャル](src/notebooks/1/gem_yukawa_public.ipynb)
-- [第2講　テンソル力と重陽子](src/notebooks/2/gem_tensor_public.ipynb)
-- [第3講　中間子論（OBEP）](src/notebooks/3/)
+- [第1講 Yukawa ポテンシャル](src/notebooks/1/gem_yukawa_public.ipynb)
+- [第2講 テンソル力と重陽子](src/notebooks/2/gem_tensor_public.ipynb)
+- [第3講 中間子論（OBEP）](src/notebooks/3/)
 
-第3講では `obep.py` を編集します。Colab では最初のコードセルを実行すると、必要な5つのモジュールがそろいます。手元の Jupyter では、ZIP を展開してから中のノートブックを開いてください。
+<!-- 第3講では `obep.py` を編集します。Colab では最初のコードセルを実行すると、必要な5つのモジュールがそろいます。手元の Jupyter では、ZIP を展開してから中のノートブックを開いてください。 -->
 
 <!-- ## ウェブサイトの更新 -->
 
