@@ -13,8 +13,11 @@
 - [第2講 テンソル力と重陽子](src/notebooks/2/gem_tensor_public.ipynb)
 - [第3講 中間子論（OBEP）](src/notebooks/3/)
 - [第4講 パイオンレス有効場理論と二核子散乱](src/notebooks/4/)
+- [第5講 パイオンレス有効場理論と三体束縛系](src/notebooks/5/)
 
 第4講は [Google Colab で開く](https://colab.research.google.com/github/TokuroFukui/Lecture_Kyoto2026/blob/main/src/notebooks/4/ls_pionless_public.ipynb) と、最初のコードセルでモジュールと PWA93 のデータを取得できる。手元の Jupyter では、[演習用 ZIP](https://tokurofukui.github.io/Lecture_Kyoto2026/assets/downloads/ls_pionless_public.zip) を展開して `ls_pionless_public.ipynb` を開く。
+
+第5講は [Google Colab で開く](https://colab.research.google.com/github/TokuroFukui/Lecture_Kyoto2026/blob/main/src/notebooks/5/gem3b_pionless_public.ipynb) と、最初のコードセルで GEM のモジュール、チャネル表、二体力の低エネルギー定数を取得できる。手元の Jupyter では、[演習用 ZIP](https://tokurofukui.github.io/Lecture_Kyoto2026/assets/downloads/gem3b_pionless_public.zip) を展開して `gem3b_pionless_public.ipynb` を開く。
 
 <!-- 第3講では `obep.py` を編集します。Colab では最初のコードセルを実行すると、必要な5つのモジュールがそろいます。手元の Jupyter では、ZIP を展開してから中のノートブックを開いてください。 -->
 

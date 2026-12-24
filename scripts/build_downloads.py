@@ -38,6 +38,19 @@ def main():
     files = sorted(folder.glob("src/*.py")) + sorted(folder.glob("PWA93/*_np.txt"))
     build_zip("4", "ls_pionless_public", [p.relative_to(folder).as_posix() for p in files])
 
+    # The three-body GEM exercise reads the channel list and fitted two-body LECs.
+    build_zip("5", "gem3b_pionless_public", (
+        "src/basis.py",
+        "src/coordinate.py",
+        "src/folding.py",
+        "src/potential.py",
+        "src/projection.py",
+        "src/threebody.py",
+        "src/triton.py",
+        "data/channels.dat",
+        "data/lecs_PWA93_NLO.json",
+    ))
+
 
 if __name__ == "__main__":
     main()

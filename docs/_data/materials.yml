@@ -19,7 +19,8 @@ lecture4:
   notebook: "assets/downloads/ls_pionless_public.zip"
   colab: "src/notebooks/4/ls_pionless_public.ipynb"
 lecture5:
-  notebook: ""
+  notebook: "assets/downloads/gem3b_pionless_public.zip"
+  colab: "src/notebooks/5/gem3b_pionless_public.ipynb"
 lecture6:
   notebook: ""
 lecture7: {}

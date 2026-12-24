@@ -1,0 +1,718 @@
+{
+  "schema_version": 1,
+  "interaction": "PWA93_NLO_Lambda1.3_n2",
+  "normalization": {
+    "basis": "partial_wave",
+    "state_normalization": "NOC2",
+    "momentum_measure": "d^3p/(2*pi)^3",
+    "partial_wave_projection": "MEC2",
+    "central_projection": "F_l(p', p) = (1/2) integral_-1^1 dx P_l(x) f(p', p, x), x = cos(theta)"
+  },
+  "cutoff_policy": "Fitted at the regulator in fit.regulator; refit after changing it.",
+  "lecs": {
+    "lo": {
+      "unit": "1e4 GeV^-2",
+      "values": {
+        "C1S0": -0.011748223230327096,
+        "C3S1": -0.014568432958156392
+      }
+    },
+    "nlo": {
+      "unit": "1e4 GeV^-4",
+      "values": {
+        "C1S0": -0.010158534955964051,
+        "C3S1": -0.09759432904320091,
+        "C3S1_3D1": -0.08255911511949185,
+        "C1P1": 0.3808528770000112,
+        "C3P0": -0.20037622240071035,
+        "C3P1": 0.2220177444016893,
+        "C3P2": -0.05534958633133632
+      }
+    }
+  },
+  "fit": {
+    "program_version": "01b00",
+    "regulator": {
+      "kind": "exponential",
+      "cutoff_fm_inverse": 1.3,
+      "exponent": 2.0
+    },
+    "convention": "Nuclear bar (Stapp), confirmed by data provider",
+    "max_lab_energy_mev": 15.0,
+    "actual_lab_energies_mev": [
+      0.5,
+      1.0,
+      1.5,
+      2.0,
+      2.5,
+      3.0,
+      3.5,
+      4.0,
+      4.5,
+      5.0,
+      5.5,
+      6.0,
+      6.5,
+      7.0,
+      7.5,
+      8.0,
+      8.5,
+      9.0,
+      9.5,
+      10.0,
+      10.5,
+      11.0,
+      11.5,
+      12.0,
+      12.5,
+      13.0,
+      13.5,
+      14.0,
+      14.5,
+      15.0
+    ],
+    "objective": "unweighted sum of squared angle residuals in degrees; no statistical uncertainties supplied",
+    "singlet_fit_method": "phase_shifts",
+    "singlet_threshold_parameters": {
+      "scattering_length_fm": -22.86411167193227,
+      "effective_range_fm": 2.4833361994738623,
+      "intercept_fm_inverse": 0.043736665318495134,
+      "slope_fm": 1.2416680997369312
+    },
+    "observables": [
+      "1S0",
+      "1P1",
+      "3P0",
+      "3P1",
+      "3P2",
+      "bar_delta_S",
+      "bar_delta_D",
+      "bar_epsilon_1"
+    ],
+    "rms_residuals_deg": [
+      0.21973288812640732,
+      0.27570603108119995,
+      0.28617901360971143,
+      0.13199749816992884,
+      0.01721287576516583,
+      0.044959631790100596,
+      0.631644303486963,
+      0.1194291678153195
+    ],
+    "source_files": [
+      {
+        "path": "../../4/PWA93/PWA93_1S0_np.txt",
+        "sha256": "12b529391eabf117593544897948e9190a51136a752223cecd616a7d74860aeb"
+      },
+      {
+        "path": "../../4/PWA93/PWA93_1P1_np.txt",
+        "sha256": "dc7d7c78d63a2b2892db9120854049f2f7544ec5cca7021c8693ed50d1e9d51f"
+      },
+      {
+        "path": "../../4/PWA93/PWA93_3P0_np.txt",
+        "sha256": "b02da4f7f084a1f3e27c3cee53fff18aa9135be939700d1a44d33a009ecc963c"
+      },
+      {
+        "path": "../../4/PWA93/PWA93_3P1_np.txt",
+        "sha256": "565b47fd47f1129dd218130a58eb117048323ded1b5eedd28679dc602493a344"
+      },
+      {
+        "path": "../../4/PWA93/PWA93_3P2_np.txt",
+        "sha256": "b6bbd3a9a5f2890fec3f9cdec3625c892c2234e00e01dcb017a93cef40ade8d6"
+      },
+      {
+        "path": "../../4/PWA93/PWA93_3S1_np.txt",
+        "sha256": "bc8c41543a4b7357e2e50490dc5b4f15bf014823a8bb94078d198750164809f1"
+      },
+      {
+        "path": "../../4/PWA93/PWA93_3D1_np.txt",
+        "sha256": "a3f4cb8ed5e1de8a30485837517164dd2f8118b2395e01d2ee5472c54c34412b"
+      },
+      {
+        "path": "../../4/PWA93/PWA93_3S1-3D1_mixing_np.txt",
+        "sha256": "13c5a105f338e75224e64d1719414e0fb6148b0bba0e4c1145ed5ebb67866b44"
+      }
+    ],
+    "optimization": {
+      "1S0": {
+        "success": true,
+        "cost_deg2": 1.448476263731167,
+        "nfev": 8,
+        "optimality": 1.2534094563845518e-06,
+        "converged_starts": 11,
+        "starts": 11,
+        "message": "`ftol` termination condition is satisfied.",
+        "attempts": [
+          {
+            "start": [
+              -30.0,
+              -15.0
+            ],
+            "solution": [
+              -45.73005547754244,
+              -1.5396902897073623
+            ],
+            "cost_deg2": 1.4484762637311477,
+            "success": true,
+            "nfev": 7,
+            "message": "`ftol` termination condition is satisfied."
+          },
+          {
+            "start": [
+              -30.0,
+              0.0
+            ],
+            "solution": [
+              -45.73005544774846,
+              -1.539690322802264
+            ],
+            "cost_deg2": 1.448476263731123,
+            "success": true,
+            "nfev": 7,
+            "message": "`ftol` termination condition is satisfied."
+          },
+          {
+            "start": [
+              -30.0,
+              15.0
+            ],
+            "solution": [
+              -45.73005542312035,
+              -1.5396903502984012
+            ],
+            "cost_deg2": 1.4484762637310986,
+            "success": true,
+            "nfev": 9,
+            "message": "`ftol` termination condition is satisfied."
+          },
+          {
+            "start": [
+              -60.0,
+              -15.0
+            ],
+            "solution": [
+              -45.730055178234984,
+              -1.53969062133262
+            ],
+            "cost_deg2": 1.4484762637311983,
+            "success": true,
+            "nfev": 10,
+            "message": "`ftol` termination condition is satisfied."
+          },
+          {
+            "start": [
+              -60.0,
+              0.0
+            ],
+            "solution": [
+              -45.730055258691294,
+              -1.5396905331580926
+            ],
+            "cost_deg2": 1.4484762637311266,
+            "success": true,
+            "nfev": 14,
+            "message": "Both `ftol` and `xtol` termination conditions are satisfied."
+          },
+          {
+            "start": [
+              -60.0,
+              15.0
+            ],
+            "solution": [
+              -45.73005576968101,
+              -1.5396899664508252
+            ],
+            "cost_deg2": 1.4484762637315793,
+            "success": true,
+            "nfev": 8,
+            "message": "`ftol` termination condition is satisfied."
+          },
+          {
+            "start": [
+              -100.0,
+              -15.0
+            ],
+            "solution": [
+              -45.73005564202811,
+              -1.5396901073532108
+            ],
+            "cost_deg2": 1.4484762637312936,
+            "success": true,
+            "nfev": 15,
+            "message": "`ftol` termination condition is satisfied."
+          },
+          {
+            "start": [
+              -100.0,
+              0.0
+            ],
+            "solution": [
+              -45.73005537383427,
+              -1.539690404498869
+            ],
+            "cost_deg2": 1.4484762637310848,
+            "success": true,
+            "nfev": 10,
+            "message": "`ftol` termination condition is satisfied."
+          },
+          {
+            "start": [
+              -100.0,
+              15.0
+            ],
+            "solution": [
+              -45.73005538460045,
+              -1.5396903930999981
+            ],
+            "cost_deg2": 1.4484762637311726,
+            "success": true,
+            "nfev": 9,
+            "message": "`ftol` termination condition is satisfied."
+          },
+          {
+            "start": [
+              -45.730055178234984,
+              -1.53969062133262
+            ],
+            "solution": [
+              -45.730055391194796,
+              -1.5396903853385446
+            ],
+            "cost_deg2": 1.4484762637310862,
+            "success": true,
+            "nfev": 2,
+            "message": "`ftol` termination condition is satisfied."
+          },
+          {
+            "start": [
+              -45.83411839021245,
+              -14.823542300422034
+            ],
+            "solution": [
+              -45.73005517457408,
+              -1.539690625684123
+            ],
+            "cost_deg2": 1.448476263731167,
+            "success": true,
+            "nfev": 8,
+            "message": "`ftol` termination condition is satisfied."
+          }
+        ],
+        "threshold_parameters": {
+          "scattering_length_fm": -22.86411167193227,
+          "effective_range_fm": 2.4833361994738623,
+          "intercept_fm_inverse": 0.043736665318495134,
+          "slope_fm": 1.2416680997369312
+        }
+      },
+      "3S1-3D1": {
+        "success": true,
+        "cost_deg2": 12.457776622298752,
+        "nfev": 4,
+        "optimality": 1.3737760275665788e-07,
+        "converged_starts": 10,
+        "starts": 10,
+        "message": "`ftol` termination condition is satisfied.",
+        "attempts": [
+          {
+            "start": [
+              -60.0,
+              0.0,
+              -10.0
+            ],
+            "solution": [
+              -56.707744198918114,
+              -14.792002554914538,
+              -12.513172763638975
+            ],
+            "cost_deg2": 12.457776622298683,
+            "success": true,
+            "nfev": 7,
+            "message": "`ftol` termination condition is satisfied."
+          },
+          {
+            "start": [
+              -60.0,
+              0.0,
+              10.0
+            ],
+            "solution": [
+              -56.7077442926991,
+              -14.792002554154429,
+              -12.513172434942115
+            ],
+            "cost_deg2": 12.45777662229868,
+            "success": true,
+            "nfev": 9,
+            "message": "`ftol` termination condition is satisfied."
+          },
+          {
+            "start": [
+              -100.0,
+              15.0,
+              -10.0
+            ],
+            "solution": [
+              -56.707744357431714,
+              -14.792002524170158,
+              -12.513172384626275
+            ],
+            "cost_deg2": 12.457776622298685,
+            "success": true,
+            "nfev": 8,
+            "message": "`ftol` termination condition is satisfied."
+          },
+          {
+            "start": [
+              -100.0,
+              15.0,
+              10.0
+            ],
+            "solution": [
+              -56.70774456889662,
+              -14.792002454445209,
+              -12.513172048052672
+            ],
+            "cost_deg2": 12.457776622298757,
+            "success": true,
+            "nfev": 12,
+            "message": "`ftol` termination condition is satisfied."
+          },
+          {
+            "start": [
+              -150.0,
+              40.0,
+              -10.0
+            ],
+            "solution": [
+              -56.70774488855654,
+              -14.7920020897168,
+              -12.51317306341556
+            ],
+            "cost_deg2": 12.457776622298665,
+            "success": true,
+            "nfev": 6,
+            "message": "`ftol` termination condition is satisfied."
+          },
+          {
+            "start": [
+              -150.0,
+              40.0,
+              10.0
+            ],
+            "solution": [
+              -56.70774393855806,
+              -14.792002532550494,
+              -12.51317382006065
+            ],
+            "cost_deg2": 12.457776622298978,
+            "success": true,
+            "nfev": 7,
+            "message": "`ftol` termination condition is satisfied."
+          },
+          {
+            "start": [
+              -30.0,
+              -15.0,
+              -10.0
+            ],
+            "solution": [
+              -56.70774487281138,
+              -14.792002190949546,
+              -12.513172518139594
+            ],
+            "cost_deg2": 12.457776622298653,
+            "success": true,
+            "nfev": 9,
+            "message": "`ftol` termination condition is satisfied."
+          },
+          {
+            "start": [
+              -30.0,
+              -15.0,
+              10.0
+            ],
+            "solution": [
+              -56.70774491840094,
+              -14.792002204229538,
+              -12.51317228153057
+            ],
+            "cost_deg2": 12.457776622298754,
+            "success": true,
+            "nfev": 10,
+            "message": "`ftol` termination condition is satisfied."
+          },
+          {
+            "start": [
+              -56.70774456889662,
+              -14.792002454445209,
+              -12.513172048052672
+            ],
+            "solution": [
+              -56.70774464548767,
+              -14.792002409710461,
+              -12.51317204353653
+            ],
+            "cost_deg2": 12.457776622298752,
+            "success": true,
+            "nfev": 4,
+            "message": "`ftol` termination condition is satisfied."
+          },
+          {
+            "start": [
+              -51.82439798545389,
+              -44.52975653091214,
+              -16.20075485170899
+            ],
+            "solution": [
+              -56.70774434611106,
+              -14.792002169826471,
+              -12.513174507285319
+            ],
+            "cost_deg2": 12.457776622299374,
+            "success": true,
+            "nfev": 11,
+            "message": "`ftol` termination condition is satisfied."
+          }
+        ]
+      },
+      "1P1": {
+        "success": true,
+        "cost_deg2": 2.280414467236428,
+        "nfev": 6,
+        "optimality": 4.007666402124097e-09,
+        "converged_starts": 4,
+        "starts": 4,
+        "message": "`ftol` termination condition is satisfied.",
+        "attempts": [
+          {
+            "start": [
+              73.6555645121596
+            ],
+            "solution": [
+              57.72442650674487
+            ],
+            "cost_deg2": 2.280414467236428,
+            "success": true,
+            "nfev": 6,
+            "message": "`ftol` termination condition is satisfied."
+          },
+          {
+            "start": [
+              0.0
+            ],
+            "solution": [
+              57.72442674089432
+            ],
+            "cost_deg2": 2.2804144672364233,
+            "success": true,
+            "nfev": 7,
+            "message": "`ftol` termination condition is satisfied."
+          },
+          {
+            "start": [
+              57.72442650674487
+            ],
+            "solution": [
+              57.72442667089805
+            ],
+            "cost_deg2": 2.280414467236415,
+            "success": true,
+            "nfev": 2,
+            "message": "`ftol` termination condition is satisfied."
+          },
+          {
+            "start": [
+              51.72729628459812
+            ],
+            "solution": [
+              57.724426555738624
+            ],
+            "cost_deg2": 2.280414467236437,
+            "success": true,
+            "nfev": 5,
+            "message": "`ftol` termination condition is satisfied."
+          }
+        ]
+      },
+      "3P0": {
+        "success": true,
+        "cost_deg2": 2.4569528349188228,
+        "nfev": 2,
+        "optimality": 1.8989529258151425e-08,
+        "converged_starts": 4,
+        "starts": 4,
+        "message": "`ftol` termination condition is satisfied.",
+        "attempts": [
+          {
+            "start": [
+              -33.47694745092266
+            ],
+            "solution": [
+              -30.37026430405204
+            ],
+            "cost_deg2": 2.4569528349188445,
+            "success": true,
+            "nfev": 5,
+            "message": "`ftol` termination condition is satisfied."
+          },
+          {
+            "start": [
+              0.0
+            ],
+            "solution": [
+              -30.37026430405204
+            ],
+            "cost_deg2": 2.4569528349188445,
+            "success": true,
+            "nfev": 6,
+            "message": "`ftol` termination condition is satisfied."
+          },
+          {
+            "start": [
+              -30.37026430405204
+            ],
+            "solution": [
+              -30.370264273121478
+            ],
+            "cost_deg2": 2.4569528349188228,
+            "success": true,
+            "nfev": 2,
+            "message": "`ftol` termination condition is satisfied."
+          },
+          {
+            "start": [
+              -36.27526961613454
+            ],
+            "solution": [
+              -30.37026434084852
+            ],
+            "cost_deg2": 2.4569528349188254,
+            "success": true,
+            "nfev": 5,
+            "message": "`ftol` termination condition is satisfied."
+          }
+        ]
+      },
+      "3P1": {
+        "success": true,
+        "cost_deg2": 0.522700185693611,
+        "nfev": 5,
+        "optimality": 3.545336721366343e-10,
+        "converged_starts": 4,
+        "starts": 4,
+        "message": "`gtol` termination condition is satisfied.",
+        "attempts": [
+          {
+            "start": [
+              38.945174780027884
+            ],
+            "solution": [
+              33.65038774360087
+            ],
+            "cost_deg2": 0.5227001856936093,
+            "success": true,
+            "nfev": 5,
+            "message": "`ftol` termination condition is satisfied."
+          },
+          {
+            "start": [
+              0.0
+            ],
+            "solution": [
+              33.650387865769595
+            ],
+            "cost_deg2": 0.5227001856936112,
+            "success": true,
+            "nfev": 6,
+            "message": "`gtol` termination condition is satisfied."
+          },
+          {
+            "start": [
+              33.65038774360087
+            ],
+            "solution": [
+              33.65038774360087
+            ],
+            "cost_deg2": 0.5227001856936093,
+            "success": true,
+            "nfev": 6,
+            "message": "`xtol` termination condition is satisfied."
+          },
+          {
+            "start": [
+              32.353243567383615
+            ],
+            "solution": [
+              33.65038770577071
+            ],
+            "cost_deg2": 0.522700185693611,
+            "success": true,
+            "nfev": 5,
+            "message": "`gtol` termination condition is satisfied."
+          }
+        ]
+      },
+      "3P2": {
+        "success": true,
+        "cost_deg2": 0.008888492763210994,
+        "nfev": 5,
+        "optimality": 4.815216018768718e-09,
+        "converged_starts": 4,
+        "starts": 4,
+        "message": "`ftol` termination condition is satisfied.",
+        "attempts": [
+          {
+            "start": [
+              -8.059580092272553
+            ],
+            "solution": [
+              -8.389126934612953
+            ],
+            "cost_deg2": 0.00888849276321148,
+            "success": true,
+            "nfev": 4,
+            "message": "`ftol` termination condition is satisfied."
+          },
+          {
+            "start": [
+              0.0
+            ],
+            "solution": [
+              -8.389126938670294
+            ],
+            "cost_deg2": 0.008888492763212926,
+            "success": true,
+            "nfev": 6,
+            "message": "`ftol` termination condition is satisfied."
+          },
+          {
+            "start": [
+              -8.389126934612953
+            ],
+            "solution": [
+              -8.389126934078169
+            ],
+            "cost_deg2": 0.008888492763210994,
+            "success": true,
+            "nfev": 5,
+            "message": "`ftol` termination condition is satisfied."
+          },
+          {
+            "start": [
+              -9.234339846514102
+            ],
+            "solution": [
+              -8.389126957217089
+            ],
+            "cost_deg2": 0.00888849276321266,
+            "success": true,
+            "nfev": 5,
+            "message": "`ftol` termination condition is satisfied."
+          }
+        ]
+      }
+    },
+    "deuteron_binding_energy_fitted": false
+  }
+}
