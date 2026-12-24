@@ -51,6 +51,23 @@ def main():
         "data/lecs_PWA93_NLO.json",
     ))
 
+    # The OBEP + Fujita–Miyazawa exercise uses the channel list and no LEC file.
+    build_zip("6", "gem3b_OBEP+FM_public", (
+        "src/basis.py",
+        "src/coordinate.py",
+        "src/fm_angular.py",
+        "src/fm_coupling.py",
+        "src/fm_threebody.py",
+        "src/folding.py",
+        "src/obep_kernel.py",
+        "src/obep_momentum.py",
+        "src/potential.py",
+        "src/projection.py",
+        "src/threebody.py",
+        "src/triton.py",
+        "data/channels.dat",
+    ))
+
 
 if __name__ == "__main__":
     main()

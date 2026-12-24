@@ -22,7 +22,8 @@ lecture5:
   notebook: "assets/downloads/gem3b_pionless_public.zip"
   colab: "src/notebooks/5/gem3b_pionless_public.ipynb"
 lecture6:
-  notebook: ""
+  notebook: "assets/downloads/gem3b_OBEP+FM_public.zip"
+  colab: "src/notebooks/6/gem3b_OBEP%2BFM_public.ipynb"
 lecture7: {}
 lecture8: {}
 
