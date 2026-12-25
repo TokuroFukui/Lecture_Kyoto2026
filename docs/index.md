@@ -19,14 +19,14 @@ header:
 ても紹介する(こちらはハンズオンではない)。
 
 
-[スケジュール](#schedule)と[講義内容（予定）](#lectures)を以下に示す。
-第1講から第6講までは共通の講義資料（PDF）を使う。
-サンプルコードは各講の欄に順次掲載する。
-
-講義に関する質問や、資料・サンプルコードの誤りの連絡は、以下で受け付ける。
-
-- [GitHub Issues](https://github.com/TokuroFukui/Lecture_Kyoto2026/issues)
-- [メール](mailto:tokuro.fukui@artsci.kyushu-u.ac.jp?subject=京都大学集中講義2026)
+### 詳細
+- [スケジュール](#schedule)
+- [講義内容](#lectures)
+- [講義資料](#講義資料)
+- 板書による講義を基本とする
+- 講義に関する質問や、資料・サンプルコードの誤りの連絡は、以下で受け付ける。
+  - [GitHub Issues](https://github.com/TokuroFukui/Lecture_Kyoto2026/issues)
+  - [メール](mailto:tokuro.fukui@artsci.kyushu-u.ac.jp?subject=京都大学集中講義2026)
 
 # スケジュール
 {: #schedule }
@@ -36,7 +36,7 @@ header:
 | 時間 | 12月23日<span>（水）</span> | 12月24日<span>（木）</span> | 12月25日<span>（金）</span> |
 | --- | --- | --- | --- |
 | 10:30〜12:00 | [第1講 <br> 核力の概観・Yukawa ポテンシャル](#lecture1) | [第4講 <br> パイオンレス有効場理論と二核子散乱](#lecture4) | [第7講 <br> カイラル有効場理論と最近の話題](#lecture7) |
-| 13:15〜14:45 | [第2講 <br> テンソル力と重陽子](#lecture2) | [第5講 <br> パイオンレス有効場理論と三体束縛系](#lecture5) | [第8講 <br> テンソル力に起因する量子もつれ](#lecture8) |
+| 13:15〜14:45 | [第2講 <br> テンソル力と重陽子](#lecture2) | [第5講 <br> パイオンレス有効場理論と三体束縛系](#lecture5) | [第8講 <br> テンソル力が誘起する量子もつれ](#lecture8) |
 | 15:00〜16:30 | [第3講 <br> 中間子論](#lecture3) | [第6講 <br> Fujita&ndash;Miyazawa 三体核力](#lecture6) | [物理学第二教室談話会](#seminar) |
 {: .schedule }
 
@@ -55,6 +55,7 @@ header:
 - 未完成であり、随時更新する
   - 最終更新: 2026年12月23日
   - 章により日本語と英語が混在してしまっている
+  - [第7講: カイラル有効場理論](#lecture7)と[第8講: テンソル力が誘起する量子もつれ](#lecture8)は講義資料に含まれない
 
 <!-- 以下はシラバスに沿った予定であり、扱う内容や順序は一部変更する場合がある。 -->
 
@@ -112,11 +113,11 @@ Fujita&ndash;Miyazawa 三体核力の三体束縛系への寄与を調べる。
 カイラル有効場理論の概要と三体核力について学ぶ。
 また、カイラル有効場理論が導く核力が核子多体系に及ぼす影響を考える。
 
-- [第7講資料](hoge){:target="_blank"}
+- 板書のみ
 
 <!-- {% include materials.html topic="lecture7" %} -->
 
-## 第8講: テンソル力に起因する量子もつれ
+## 第8講: テンソル力が誘起する量子もつれ
 {: #lecture8}
 
 テンソル力が誘起する量子もつれについて学ぶ。
@@ -124,10 +125,7 @@ Fujita&ndash;Miyazawa 三体核力の三体束縛系への寄与を調べる。
 種々の量子もつれ指標が解析的に計算できる。
 スピンと軌道自由度間の量子もつれが密度の異方性と密接に関わっていることを議論する。
 
-
-- [第8講資料](fuga){:target="_blank"}
-
-<!-- {% include materials.html topic="lecture8" %} -->
+{% include materials.html topic="lecture8" label="第8講資料" %}
 
 ## 物理学第二教室談話会
 {: #seminar }
@@ -142,5 +140,5 @@ Fujita&ndash;Miyazawa 三体核力の三体束縛系への寄与を調べる。
 
 {% include materials.html topic="report" label="レポート課題 PDF" %}
 
-- 提出期限: 2027年xx月xx日
-- 提出方法: TBA
+- 提出期限: 2027年1月25日
+- 提出方法: 福井宛てにメールで提出(メールアドレスはレポート課題表紙に記載)

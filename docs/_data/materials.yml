@@ -25,10 +25,11 @@ lecture6:
   notebook: "assets/downloads/gem3b_OBEP+FM_public.zip"
   colab: "src/notebooks/6/gem3b_OBEP%2BFM_public.ipynb"
 lecture7: {}
-lecture8: {}
+lecture8:
+  pdf: "assets/pdf/KyotoHandson3NF2026_entangle_public.pdf"
 
 # 談話会とレポートは講義資料とは別の PDF です。
 colloquium:
-  pdf: ""
+  pdf: "assets/pdf/KyotoDanwakai2026.pdf"
 report:
   pdf: "assets/pdf/KyotoHandson3NF2026_report_v1.pdf"
